@@ -1,0 +1,3 @@
+# LLM-readable summary of this site: https://joaopedrocs.tech/llms.txt
+User-agent: *
+Allow: /

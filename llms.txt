@@ -1,0 +1,66 @@
+# João Pedro
+
+> Computer Science student at UFABC (Federal University of ABC), based in Santo André, SP, Brazil. Pursuing a Bachelor of Science and Technology with a focus on Computer Science. Builds algorithmic simulators, data pipelines and high-performance parallel programs (OpenMP, Pthreads, CUDA). Former Operational Efficiency Intern at Shopper.com.br.
+
+Portfolio: https://joaopedrocs.tech/ (English and Portuguese). This file summarizes the site for readers and tools that do not browse it.
+
+## Key strengths
+
+- Algorithms and optimization applied to real operations: built a warehouse slotting simulator at Shopper that fed the layout of a new Fulfillment Center (projected efficiency gain of about 20%), and an open-source slotting engine that cuts picking distance by 42.9% on synthetic data.
+- Full-stack data work: from raw, daily-growing operational data to automated pipelines (Google Apps Script, GitHub Actions, Metabase) and dashboards used by front-line operators.
+- High-performance computing: parallel programs in OpenMP, Pthreads, CUDA and MPI, with measured speedups of up to 29.95× (Eternity II solver).
+- Engineering rigor: exact algorithms (Held-Karp) checked against brute force, 390+ tests including property tests and regression snapshots, and honest reporting of limits (results labeled as synthetic data).
+- Self-directed learner with an interdisciplinary background (Mathematics, Physics, Engineering, Economics); also works comfortably in English and Portuguese.
+
+## Contact
+
+- Email: joaopedrocorreasilva0@gmail.com
+- GitHub: https://github.com/JoaoPedroCS
+- LinkedIn: https://www.linkedin.com/in/joao-pedro-cs
+- Location: Santo André, São Paulo, Brazil
+
+## Education
+
+- Federal University of ABC (UFABC), Jun 2023 — present. Bachelor of Science and Technology, with a focus on Computer Science. Coursework and experience: advanced algorithms, data structures, high-performance parallel programming (OpenMP, Pthreads, CUDA), shaders for computer graphics, information security and cryptography; plus Mathematics, Physics, Chemistry, Engineering, Economics and Social Sciences.
+
+## Experience
+
+- Operational Efficiency Intern, Shopper.com.br, Aug 2025 — Jul 2026.
+  - Built an end-to-end algorithmic simulator (pipeline) for warehouse slotting that maps picking routes and evaluates slotting logic; it led to an optimized layout for the new Fulfillment Center in Brasília, with a projected efficiency gain of about 20%.
+  - Structured, cleaned and optimized complex, daily-growing databases; designed automated pipelines with Google Sheets, Google Apps Script, GitHub Actions, Metabase and Google Web App.
+  - Built BI and operational tools for front-line operators across multiple warehouses, including production planning and control (PCP) tools for team allocation (demand forecasting, headcount sizing, inventory keeping, KPI dashboards).
+  - Integrated generative AI tools (Codex and Claude) into the workflow to speed up coding and internal tool development.
+  - Applied agile methodologies, mainly PDCA.
+
+## Projects
+
+- **Featured: [Warehouse Slotting](https://slotting.joaopedrocs.tech/)** ([code](https://github.com/JoaoPedroCS/Warehouse-Slotting)): an end-to-end optimization engine plus a live 3D demo, answering the logistics question "where should each product go so that picking takes fewer steps?" (the number of possible arrangements exceeds 10^60).
+  - Engine (Python, numpy, pandas): models the warehouse as a graph with a frozen, validated schema (picking-graph 2.0, checked identically in Python and TypeScript). From three inputs (SKU catalog, order history, layout JSON) it optimizes slotting with local search (plus a fast greedy mode), respecting shelf capacity and product classes.
+  - Measures every order on its real shortest path: exact Held-Karp up to 10 stops, nearest neighbor + 2-opt beyond that.
+  - Result: on an example warehouse with 100% synthetic data (3,000 SKUs, 20,000 generated orders), average picking distance drops 42.9% (129.3 m → 73.8 m). The project is deliberately company-agnostic and not measured on a real operation.
+  - Live 3D showcase (TypeScript, Vite, Three.js, no backend): 5 robots replay the exact routes with distances matching the Python engine to the millimeter; compare naive vs. optimized slotting side by side, demand heatmap, speed control, PT/EN.
+  - Quality: 390+ independent tests (hand calculations, brute force over all 1,024 10-aisle traversals, property tests, regression snapshots).
+  - Shows: algorithm design, optimization, data modeling, testing discipline and front-end visualization, delivered as a public, runnable project.
+- Supply Chain Analytics (Shopper): a discrete-event capacity simulator for the receiving dock (supplier queue time vs. operator idle time) and a tool that monitors and forecasts shelf replenishment effectiveness.
+- [Eternity II Solver (MPI)](https://github.com/JoaoPedroCS/EternityII): university pair project in C. Optimized a backtracking solver with a color index and spiral filling, and parallelized it with MPI in a master-worker model; speedups of 3.04× to 29.95× on the professor's inputs with 6 processes.
+- [World Cup 2026 Pool](https://joaopedrocs.github.io/BolaoDaCopa/) ([code](https://github.com/JoaoPedroCS/BolaoDaCopa)): static site (plain HTML/CSS/JS) that ran a prediction pool among friends, fetching real scores via a Cloudflare Worker and recalculating the ranking live. Now retired.
+- Mini Web Projects: a Pokédex using PokeAPI, an iOS-style calculator and a to-do list, built while learning front-end.
+- Hackathon Tractian: sales proposal exercise for a beverage plant losing money to machine downtime on a limited budget.
+
+## Skills
+
+- Parallel computing: OpenMP, Pthreads, CUDA
+- Data and automation: Google Sheets, Google Apps Script, Google Web App, Metabase
+- CI/CD and process: GitHub Actions, Agile / PDCA
+- Generative AI: Codex, Claude
+- Languages and technologies: Python, TypeScript, Java, Rust, C, Go, SQL, PostgreSQL, AWS, Google Cloud, Docker, TensorFlow, Linux, GitHub, React, HTML, CSS, PHP
+
+## Certifications
+
+- AWS Educate: Cloud Computing 101
+- freeCodeCamp: Responsive Web Design / JavaScript Algorithms and Data Structures
+- Rocketseat: PHP and Laravel
+
+## Languages
+
+- Portuguese (native), English (fluent), Spanish (intermediate), Mandarin (beginner), French (beginner)
