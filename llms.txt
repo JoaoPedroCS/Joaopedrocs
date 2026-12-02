@@ -9,7 +9,7 @@ Portfolio: https://joaopedrocs.tech/ (English and Portuguese). This file summari
 - Algorithms and optimization applied to real operations: built a warehouse slotting simulator at Shopper that fed the layout of a new Fulfillment Center (projected efficiency gain of about 20%), and an open-source slotting engine that cuts picking distance by 42.9% on synthetic data.
 - Full-stack data work: from raw, daily-growing operational data to automated pipelines (Google Apps Script, GitHub Actions, Metabase) and dashboards used by front-line operators.
 - High-performance computing: parallel programs in OpenMP, Pthreads, CUDA and MPI, with measured speedups of up to 29.95× (Eternity II solver).
-- Engineering rigor: exact algorithms (Held-Karp) checked against brute force, 390+ tests including property tests and regression snapshots, and honest reporting of limits (results labeled as synthetic data).
+- Engineering rigor: exact algorithms (Held-Karp) checked against brute force, 460+ tests including property tests and regression snapshots, and honest reporting of limits (results labeled as synthetic data).
 - Self-directed learner with an interdisciplinary background (Mathematics, Physics, Engineering, Economics); also works comfortably in English and Portuguese.
 
 ## Contact
@@ -35,11 +35,11 @@ Portfolio: https://joaopedrocs.tech/ (English and Portuguese). This file summari
 ## Projects
 
 - **Featured: [Warehouse Slotting](https://slotting.joaopedrocs.tech/)** ([code](https://github.com/JoaoPedroCS/Warehouse-Slotting)): an end-to-end optimization engine plus a live 3D demo, answering the logistics question "where should each product go so that picking takes fewer steps?" (the number of possible arrangements exceeds 10^60).
-  - Engine (Python, numpy, pandas): models the warehouse as a graph with a frozen, validated schema (picking-graph 2.0, checked identically in Python and TypeScript). From three inputs (SKU catalog, order history, layout JSON) it optimizes slotting with local search (plus a fast greedy mode), respecting shelf capacity and product classes.
-  - Measures every order on its real shortest path: exact Held-Karp up to 10 stops, nearest neighbor + 2-opt beyond that.
-  - Result: on an example warehouse with 100% synthetic data (3,000 SKUs, 20,000 generated orders), average picking distance drops 42.9% (129.3 m → 73.8 m). The project is deliberately company-agnostic and not measured on a real operation.
+  - Engine (Python, numpy, pandas): models the warehouse as a graph with a frozen, validated schema (picking-graph 2.0, checked identically in Python and TypeScript). From three inputs (SKU catalog, order history, layout JSON) it optimizes slotting with local search, a greedy mode and a two-level optimizer (SKU co-occurrence + exact incremental Simulated Annealing), respecting shelf capacity and product classes.
+  - Measures every order on its real shortest path: exact Held-Karp up to 10 stops, nearest neighbor + 2-opt beyond that, including intra-aisle bay picking (turn-backs, largest-gap splits) with a cross-aisle layout.
+  - Result: on an example warehouse with 100% synthetic data (3,000 SKUs, 20,000 generated orders), average picking distance drops 42.9% (129.3 m → 73.8 m) in the showcase, and up to 58.96% in a leak-free 70/30 out-of-sample benchmark against a random-per-SKU baseline. A validator with structured JSON errors lets an AI convert raw floor plans into verified inputs. The project is deliberately company-agnostic and not measured on a real operation.
   - Live 3D showcase (TypeScript, Vite, Three.js, no backend): 5 robots replay the exact routes with distances matching the Python engine to the millimeter; compare naive vs. optimized slotting side by side, demand heatmap, speed control, PT/EN.
-  - Quality: 390+ independent tests (hand calculations, brute force over all 1,024 10-aisle traversals, property tests, regression snapshots).
+  - Quality: 460+ automated tests in Python and TypeScript (hand calculations, brute force over all 1,024 10-aisle traversals, property tests, regression snapshots).
   - Shows: algorithm design, optimization, data modeling, testing discipline and front-end visualization, delivered as a public, runnable project.
 - Supply Chain Analytics (Shopper): a discrete-event capacity simulator for the receiving dock (supplier queue time vs. operator idle time) and a tool that monitors and forecasts shelf replenishment effectiveness.
 - [Eternity II Solver (MPI)](https://github.com/JoaoPedroCS/EternityII): university pair project in C. Optimized a backtracking solver with a color index and spiral filling, and parallelized it with MPI in a master-worker model; speedups of 3.04× to 29.95× on the professor's inputs with 6 processes.
