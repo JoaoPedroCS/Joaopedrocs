@@ -21,16 +21,17 @@ Portfolio: https://joaopedrocs.tech/ (English and Portuguese). This file summari
 
 ## Education
 
-- Federal University of ABC (UFABC), Jun 2023 — present. Bachelor of Science and Technology, with a focus on Computer Science. Coursework and experience: advanced algorithms, data structures, high-performance parallel programming (OpenMP, Pthreads, CUDA), shaders for computer graphics, information security and cryptography; plus Mathematics, Physics, Chemistry, Engineering, Economics and Social Sciences.
+- Federal University of ABC (UFABC), Jun 2023 — present. Bachelor of Science and Technology, Computer Science track. Computing coursework: algorithms and data structures, parallel programming (OpenMP, Pthreads, MPI, CUDA), shaders for computer graphics, information security and cryptography; plus an interdisciplinary base in mathematics, physics, chemistry, engineering, economics and the social sciences.
 
 ## Experience
 
 - Operational Efficiency Intern, Shopper.com.br, Aug 2025 — Jul 2026.
-  - Built an end-to-end algorithmic simulator (pipeline) for warehouse slotting that maps picking routes and evaluates slotting logic; it led to an optimized layout for the new Fulfillment Center in Brasília, with a projected efficiency gain of about 20%.
-  - Structured, cleaned and optimized complex, daily-growing databases; designed automated pipelines with Google Sheets, Google Apps Script, GitHub Actions, Metabase and Google Web App.
-  - Built BI and operational tools for front-line operators across multiple warehouses, including production planning and control (PCP) tools for team allocation (demand forecasting, headcount sizing, inventory keeping, KPI dashboards).
-  - Integrated generative AI tools (Codex and Claude) into the workflow to speed up coding and internal tool development.
-  - Applied agile methodologies, mainly PDCA.
+  - Built the warehouse slotting simulator used to design the layout of the new fulfillment center in Brasília, with a projected efficiency gain of about 20%.
+  - Built a discrete-event simulator to size the receiving team per shift, balancing supplier queue time against operator idle time.
+  - Automated the daily data pipelines (Google Sheets, Apps Script, GitHub Actions, Metabase and Web App) that clean, integrate and visualize fast-growing operational data.
+  - Created planning tools for team allocation, demand forecasting, team sizing and inventory control, used by front-line operators across several warehouses.
+  - Used AI coding assistants (Claude and Codex) to ship internal tools faster.
+  - Ran continuous-improvement cycles (PDCA) across these projects.
 
 ## Projects
 
@@ -41,7 +42,7 @@ Portfolio: https://joaopedrocs.tech/ (English and Portuguese). This file summari
   - Live 3D showcase (TypeScript, Vite, Three.js, no backend): 5 robots replay the exact routes with distances matching the Python engine to the millimeter; compare naive vs. optimized slotting side by side, demand heatmap, speed control, PT/EN.
   - Quality: 460+ automated tests in Python and TypeScript (hand calculations, brute force over all 1,024 10-aisle traversals, property tests, regression snapshots).
   - Shows: algorithm design, optimization, data modeling, testing discipline and front-end visualization, delivered as a public, runnable project.
-- **Featured: [Supergravity CLI](https://github.com/JoaoPedroCS/Supergravity-cli)**: a keyboard-first command center for Google's Antigravity CLI (agy) that turns its stock terminal into a far more powerful and versatile workspace for running AI coding agents, built with React 19, Ink 8 and TypeScript.
+- **Featured: [Supergravity CLI](https://github.com/JoaoPedroCS/Supergravity-cli)**: a keyboard-first command center for Google's Antigravity CLI (agy) for running several AI coding agents in parallel, built with React 19, Ink 8 and TypeScript.
   - A pure Agent Client Protocol (ACP) client: it runs the unmodified agy acp process over JSON-RPC on stdio, so model, effort and permission changes, agent questions and tool approvals go through native protocol calls and prompts are sent verbatim.
   - Parallel sessions in an Agents view (resume, fork, reload, restart), an always-visible footer with permission mode, account quota and context usage, a fuzzy slash menu, @ file mentions, image paste and a prompt queue.
   - Crash recovery that restarts agy and reloads every open session with its settings, plus an optional orchestrator that delegates work to parallel builder sub-agents.
@@ -54,10 +55,10 @@ Portfolio: https://joaopedrocs.tech/ (English and Portuguese). This file summari
 
 ## Skills
 
-- Parallel computing: OpenMP, Pthreads, CUDA
+- Parallel computing: OpenMP, Pthreads, MPI, CUDA
 - Data and automation: Google Sheets, Google Apps Script, Google Web App, Metabase
-- CI/CD and process: GitHub Actions, Agile / PDCA
-- Generative AI: Codex, Claude
+- Automation and practices: GitHub Actions, PDCA (continuous improvement)
+- AI-assisted development: Codex, Claude
 - Languages and technologies: Python, TypeScript, Java, Rust, C, Go, SQL, PostgreSQL, AWS, Google Cloud, Docker, TensorFlow, Linux, GitHub, React, HTML, CSS, PHP
 
 ## Certifications
