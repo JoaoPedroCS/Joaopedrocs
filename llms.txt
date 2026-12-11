@@ -57,7 +57,7 @@ Portfolio: https://joaopedrocs.tech/ (English and Portuguese). This file summari
 
 - Parallel computing: OpenMP, Pthreads, MPI, CUDA
 - Data and automation: Google Sheets, Google Apps Script, Google Web App, Metabase
-- Automation and practices: GitHub Actions, PDCA (continuous improvement)
+- Tools and practices: GitHub Actions, PDCA (continuous improvement)
 - AI-assisted development: Codex, Claude
 - Languages and technologies: Python, TypeScript, Java, Rust, C, Go, SQL, PostgreSQL, AWS, Google Cloud, Docker, TensorFlow, Linux, GitHub, React, HTML, CSS, PHP
 

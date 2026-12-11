@@ -72,7 +72,7 @@ window.LANG_PT = {
   "resume.skills": "Habilidades",
   "resume.skills.parallel": "Computação Paralela",
   "resume.skills.data": "Dados &amp; Automação",
-  "resume.skills.cicd": "Automação &amp; Práticas",
+  "resume.skills.cicd": "Ferramentas &amp; Práticas",
   "resume.skills.ai": "Desenvolvimento com IA",
 
   "projects.title": "Projetos",
